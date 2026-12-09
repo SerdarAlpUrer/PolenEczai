@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T04:17:53.590857+03:00",
+  "last_updated": "2026-12-09T04:53:41.411219+03:00",
   "source": "eskisehireo.org.tr",
   "window_days": 5,
   "pharmacies": [
@@ -109,6 +109,21 @@
       "card_type": "nobetci"
     },
     {
+      "ad": "ÖZTÜRK ECZANESİ",
+      "ilce": "MERKEZ-ODUNPAZARI",
+      "adres": "71 EVLER MAH. ERTAŞ CAD. NO:323/A — AQUAPARK İLERİSİ AYTEMİZ PETROL KARŞISI",
+      "telefon": "0551 005 03 20",
+      "telefon_raw": "05510050320",
+      "lat": "39.742930",
+      "lon": "30.581986",
+      "harita_link": "https://www.google.com/maps?q=39.742930,30.581986",
+      "nobet_baslangic": "09.12.2026 18:30",
+      "nobet_bitis": "10.12.2026 08:30",
+      "start_iso": "2026-12-09T18:30:00+03:00",
+      "end_iso": "2026-12-10T08:30:00+03:00",
+      "card_type": "nobetcig"
+    },
+    {
       "ad": "YAFAYLAR ECZANESİ",
       "ilce": "MERKEZ-ODUNPAZARI",
       "adres": "ALANÖNÜ MAH. GAZİ CAD.NO:6 — YENİ ADLİYE BİNASI A KAPISI KARŞISI",
@@ -147,21 +162,6 @@
       "lat": "39.770731",
       "lon": "30.511174",
       "harita_link": "https://www.google.com/maps?q=39.770731,30.511174",
-      "nobet_baslangic": "09.12.2026 18:30",
-      "nobet_bitis": "10.12.2026 08:30",
-      "start_iso": "2026-12-09T18:30:00+03:00",
-      "end_iso": "2026-12-10T08:30:00+03:00",
-      "card_type": "nobetcig"
-    },
-    {
-      "ad": "ÖZTÜRK ECZANESİ",
-      "ilce": "MERKEZ-ODUNPAZARI",
-      "adres": "71 EVLER MAH. ERTAŞ CAD. NO:323/A — AQUAPARK İLERİSİ AYTEMİZ PETROL KARŞISI",
-      "telefon": "0551 005 03 20",
-      "telefon_raw": "05510050320",
-      "lat": "39.742930",
-      "lon": "30.581986",
-      "harita_link": "https://www.google.com/maps?q=39.742930,30.581986",
       "nobet_baslangic": "09.12.2026 18:30",
       "nobet_bitis": "10.12.2026 08:30",
       "start_iso": "2026-12-09T18:30:00+03:00",
@@ -319,6 +319,21 @@
       "card_type": "nobetcig"
     },
     {
+      "ad": "KIRLANGIÇ ECZANESİ",
+      "ilce": "MERKEZ-ODUNPAZARI",
+      "adres": "71 EVLER MAH. DEDEOĞLU SOK. B BLOK NO:50/A — Eskişehir Şehir Hastanesi tramvay durağı karşısı",
+      "telefon": "0541 113 13 99",
+      "telefon_raw": "05411131399",
+      "lat": "39.745086",
+      "lon": "30.598078",
+      "harita_link": "https://www.google.com/maps?q=39.745086,30.598078",
+      "nobet_baslangic": "11.12.2026 18:30",
+      "nobet_bitis": "12.12.2026 10:00",
+      "start_iso": "2026-12-11T18:30:00+03:00",
+      "end_iso": "2026-12-12T10:00:00+03:00",
+      "card_type": "nobetcig"
+    },
+    {
       "ad": "ZEHRA ECZANESİ",
       "ilce": "MERKEZ-ODUNPAZARI",
       "adres": "ALANÖNÜ MAH. GAZİ CAD. NO: 14/B — ALANÖNÜ AİLE SAĞLIĞI MERKEZİ KARŞISI",
@@ -357,21 +372,6 @@
       "lat": "39.760296",
       "lon": "30.510017",
       "harita_link": "https://www.google.com/maps?q=39.760296,30.510017",
-      "nobet_baslangic": "11.12.2026 18:30",
-      "nobet_bitis": "12.12.2026 10:00",
-      "start_iso": "2026-12-11T18:30:00+03:00",
-      "end_iso": "2026-12-12T10:00:00+03:00",
-      "card_type": "nobetcig"
-    },
-    {
-      "ad": "KIRLANGIÇ ECZANESİ",
-      "ilce": "MERKEZ-ODUNPAZARI",
-      "adres": "71 EVLER MAH. DEDEOĞLU SOK. B BLOK NO:50/A — Eskişehir Şehir Hastanesi tramvay durağı karşısı",
-      "telefon": "0541 113 13 99",
-      "telefon_raw": "05411131399",
-      "lat": "39.745086",
-      "lon": "30.598078",
-      "harita_link": "https://www.google.com/maps?q=39.745086,30.598078",
       "nobet_baslangic": "11.12.2026 18:30",
       "nobet_bitis": "12.12.2026 10:00",
       "start_iso": "2026-12-11T18:30:00+03:00",
@@ -604,6 +604,21 @@
       "card_type": "nobetcig"
     },
     {
+      "ad": "AKSEL ECZANESİ",
+      "ilce": "MERKEZ-TEPEBAŞI",
+      "adres": "TUNALI MAH. SAKARYA 2 CAD. 54/A — GEÇİT İLE SIHHİYE KAVŞAĞI ARASINDA, BİRTAT EKMEK FIRINI SIRASI",
+      "telefon": "0222 321 03 63",
+      "telefon_raw": "02223210363",
+      "lat": "39.784320",
+      "lon": "30.518814",
+      "harita_link": "https://www.google.com/maps?q=39.784320,30.518814",
+      "nobet_baslangic": "13.12.2026 08:30",
+      "nobet_bitis": "14.12.2026 08:30",
+      "start_iso": "2026-12-13T08:30:00+03:00",
+      "end_iso": "2026-12-14T08:30:00+03:00",
+      "card_type": "nobetcig"
+    },
+    {
       "ad": "NİLGÜN ECZANESİ",
       "ilce": "MERKEZ-TEPEBAŞI",
       "adres": "ÇAMLICA MAH. GAZİLER SOK. NO:11/B — Çamlıca Aile Sağlık Merkezi Çapraz Yan Sokağı",
@@ -642,21 +657,6 @@
       "lat": "39.787301",
       "lon": "30.488601",
       "harita_link": "https://www.google.com/maps?q=39.787301,30.488601",
-      "nobet_baslangic": "13.12.2026 08:30",
-      "nobet_bitis": "14.12.2026 08:30",
-      "start_iso": "2026-12-13T08:30:00+03:00",
-      "end_iso": "2026-12-14T08:30:00+03:00",
-      "card_type": "nobetcig"
-    },
-    {
-      "ad": "AKSEL ECZANESİ",
-      "ilce": "MERKEZ-TEPEBAŞI",
-      "adres": "TUNALI MAH. SAKARYA 2 CAD. 54/A — GEÇİT İLE SIHHİYE KAVŞAĞI ARASINDA, BİRTAT EKMEK FIRINI SIRASI",
-      "telefon": "0222 321 03 63",
-      "telefon_raw": "02223210363",
-      "lat": "39.784320",
-      "lon": "30.518814",
-      "harita_link": "https://www.google.com/maps?q=39.784320,30.518814",
       "nobet_baslangic": "13.12.2026 08:30",
       "nobet_bitis": "14.12.2026 08:30",
       "start_iso": "2026-12-13T08:30:00+03:00",
